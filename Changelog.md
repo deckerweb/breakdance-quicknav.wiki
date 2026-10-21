@@ -1,6 +1,13 @@
 # Changelog
 
-[Deutsch](CHANGELOG-de.md)
+[Deutsch](Aenderungsverlauf)
+
+### 2.1.0 · October 22, 2026
+
+- **New:** Site Health information now explains navigation availability, addon status and menu layout.
+- **Improved:** Updated GitHub updates and plugin discovery with deckerweb Updater 2.2.1 and Library 1.1.0.
+- **Fixed:** More resilient local changelog dialog and cached form navigation with automatic invalidation.
+- **Misc:** PHP 8.1 or later is required. Existing settings and integrations are retained.
 
 ### 2.0.0 · October 8, 2026
 

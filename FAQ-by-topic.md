@@ -1,6 +1,6 @@
 # FAQ by topic
 
-[Deutsch](FAQ-de.md)
+[Deutsch](Fragen-nach-Themen)
 
 ## Getting started
 
@@ -24,7 +24,7 @@ Only when unpublished content is enabled and the user has both WordPress object-
 
 ### Which addons are supported?
 
-Existing integrations remain, with verified navigation for the supplied packages and freely available SiteCare, Jooosi Fon, Elements Hive, Express Add On and BreakColorUI Sync. Other premium packages and WPML dependencies await their own checks. See docs/ADDONS.md.
+Existing integrations remain, with verified navigation for the supplied packages and freely available SiteCare, Jooosi Fon, Elements Hive, Express Add On and BreakColorUI Sync. Full runtime tests for other premium packages and WPML dependencies are not available. See docs/ADDONS.md.
 
 ## Compatibility & data
 
@@ -32,6 +32,6 @@ Existing integrations remain, with verified navigation for the supplied packages
 
 Website and network activation are supported. Website settings and personal preferences remain site-scoped. No cross-site toolbar is created. Shared Library data is protected while another host remains installed.
 
-### What happens on uninstall, and is a snippet available?
+### What happens on uninstall?
 
-Settings and preferences are retained by default. The deletion option removes only this website’s QuickNav data; network uninstall applies each website’s choice. Breakdance content remains. A separately generated navigation-only snippet is optional; do not activate it beside the plugin.
+Settings and preferences are retained by default. The deletion option removes only this website’s QuickNav data; network uninstall applies each website’s choice. Breakdance content remains.

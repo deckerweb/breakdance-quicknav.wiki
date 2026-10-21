@@ -1,6 +1,6 @@
 # Addon-Integrationen
 
-[English](ADDONS.md)
+[English](Addons)
 
 QuickNav verlinkt ausschließlich die Verwaltung der Addons. Es aktiviert keine Addons, verändert keine ihrer Einstellungen, prüft keine Lizenzen und ruft beim Aufbau der Toolbar keine externen Dienste ab. Die Website-Einstellungen bieten einen Schalter je Navigationsintegration und einen optionalen Schalter für Untermenüs. Diese Schalter betreffen nur QuickNav. Auf bestehenden Websites bleiben die Integrationen standardmäßig eingeschaltet.
 

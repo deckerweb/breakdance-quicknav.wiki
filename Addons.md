@@ -1,6 +1,6 @@
 # Addon integrations
 
-[Deutsch](ADDONS-de.md)
+[Deutsch](Addons-de)
 
 QuickNav links only to addon administration pages. It does not activate addons, change their settings, validate licenses or request external services while rendering the toolbar. The website settings offer one switch per navigation integration and an optional submenu switch. These switches affect QuickNav alone. Existing websites retain enabled navigation by default. Addons are collected under one Add-ons menu; individual addons may be promoted to the main QuickNav menu with their children. Installed addons appear first; missing and pending entries are collapsed. The four settings sections share one form with a fixed save bar and an unsaved-change indicator. Native registered addon submenus supplement the audited child destinations in admin requests; duplicate or unauthorized links are omitted.
 

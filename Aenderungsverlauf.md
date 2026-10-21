@@ -1,6 +1,13 @@
 # Änderungsverlauf
 
-[English](CHANGELOG.md)
+[English](Changelog)
+
+### 2.1.0 · 22. Oktober 2026
+
+- **Neu:** Der Website-Zustand erklärt jetzt die Verfügbarkeit der Navigation, den Add-on-Status und die Menüdarstellung.
+- **Verbessert:** GitHub-Updates und Plugin-Entdeckung mit deckerweb Updater 2.2.1 und Library 1.1.0 aktualisiert.
+- **Behoben:** Robusterer lokaler Änderungsverlauf und zwischengespeicherte Formularnavigation mit automatischer Aktualisierung.
+- **Sonstiges:** PHP 8.1 oder höher ist erforderlich. Bestehende Einstellungen und Integrationen bleiben erhalten.
 
 ### 2.0.0 · 8. Oktober 2026
 

@@ -1,6 +1,6 @@
 # Fragen nach Themen
 
-[English](FAQ.md)
+[English](FAQ-by-topic)
 
 ## Einstieg
 
@@ -32,6 +32,6 @@ Bestehende Integrationen bleiben erhalten. Die gelieferten Pakete sowie die frei
 
 Website- und Netzwerkaktivierung werden unterstützt. Website-Einstellungen und persönliche Vorlieben gelten je Website. Es entsteht keine websiteübergreifende Toolbar. Gemeinsame Library-Daten bleiben geschützt, solange ein anderer Host installiert ist.
 
-### Was passiert bei der Deinstallation, und gibt es ein Snippet?
+### Was passiert bei der Deinstallation?
 
-Einstellungen und Vorlieben bleiben standardmäßig erhalten. Die Löschoption entfernt nur die QuickNav-Daten dieser Website; bei Netzwerk-Deinstallation gilt die Entscheidung jeder Website. Breakdance-Inhalte bleiben erhalten. Ein separat erzeugtes Snippet ausschließlich für Navigation ist optional; nicht gleichzeitig mit dem Plugin aktivieren.
+Standardmäßig bleiben Einstellungen und persönliche Vorlieben erhalten. Die Löschoption entfernt nur die QuickNav-Daten der jeweiligen Website. Eine Netzwerk-Deinstallation beachtet die Entscheidung jeder Website. Breakdance-Inhalte bleiben erhalten.
