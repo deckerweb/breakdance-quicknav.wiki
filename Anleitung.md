@@ -20,7 +20,7 @@ Alle bisherigen Links-/About-Ziele und sechs BDQN-Konstanten bleiben erhalten. D
 
 ## Updates und weitere Plugins
 
-deckerweb Updater 2.2.1 bietet Updates stabiler GitHub-Veröffentlichungen. Library 1.1.0 ergänzt die optionale Plugin-Entdeckung. Der Online-Katalog ist standardmäßig ausgeschaltet. Keine Telemetrie.
+deckerweb Updater 2.4.0 bietet Updates stabiler GitHub-Veröffentlichungen. Library 1.3.0 ergänzt die optionale Plugin-Entdeckung. Der Online-Katalog ist standardmäßig ausgeschaltet. Keine Telemetrie.
 
 ## Datenhaltung und native Editoren
 

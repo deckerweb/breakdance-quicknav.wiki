@@ -20,7 +20,7 @@ Preserve every existing Links/About destination and all six BDQN constants. Defi
 
 ## Updates and discovery
 
-Bundled deckerweb Updater 2.2.1 offers stable GitHub release updates. Library 1.1.0 adds optional plugin discovery. Online catalog access is off by default. No telemetry.
+Bundled deckerweb Updater 2.4.0 offers stable GitHub release updates. Library 1.3.0 adds optional plugin discovery. Online catalog access is off by default. No telemetry.
 
 ## Safe lifecycle and native editors
 
